@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Projects — Alex Morgan</title>
+    <meta name="description" content="Explore the projects built by Alex Morgan — full-stack apps, design systems, open-source libraries, and more." />
+    <meta name="keywords" content="projects, portfolio, React apps, open source, full-stack developer, Alex Morgan" />
+    <meta name="author" content="Alex Morgan" />
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Projects — Alex Morgan" />
+    <meta property="og:description" content="Explore the projects built by Alex Morgan — full-stack apps, design systems, open-source libraries, and more." />
+    <meta property="og:url" content="https://alexmorgan.dev/projects.html" />
+
+    <link rel="canonical" href="https://alexmorgan.dev/projects.html" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header" role="banner">
+      <nav class="nav-inner" aria-label="Primary navigation">
+        <a href="/" class="nav-logo" aria-label="Alex Morgan — Home">Alex<span>.</span></a>
+        <ul class="nav-links" id="nav-links" role="list">
+          <li><a href="/"              class="nav-link">Home</a></li>
+          <li><a href="/about.html"    class="nav-link">About</a></li>
+          <li><a href="/projects.html" class="nav-link" aria-current="page">Projects</a></li>
+          <li><a href="/contact.html"  class="nav-link">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" id="nav-toggle" aria-controls="nav-links" aria-expanded="false" aria-label="Open navigation menu">
+          <svg class="icon-menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+          <svg class="icon-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" hidden>
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+
+      <div class="page-intro">
+        <p class="section-tag animate-in">My Work</p>
+        <h1 class="animate-in animate-in-delay-1">Projects.</h1>
+        <p class="animate-in animate-in-delay-2">A collection of things I've built — from side projects and open-source tools to client work and internal products.</p>
+      </div>
+
+      <section class="projects-section container" aria-labelledby="all-projects-heading">
+        <h2 id="all-projects-heading" class="visually-hidden">All projects</h2>
+
+        <div class="projects-grid">
+
+          <!-- Project 1: Featured -->
+          <article class="project-card featured" aria-labelledby="proj1-heading">
+            <div class="project-body">
+              <p class="featured-badge">
+                <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                Featured Project
+              </p>
+              <h3 id="proj1-heading" class="project-title">TaskFlow — Real-time Project Management</h3>
+              <p class="project-desc">A collaborative project management platform used by distributed teams. Features include drag-and-drop Kanban boards, Gantt views, in-line comments, file attachments, role-based access, and full offline support via service workers. Built to handle thousands of concurrent WebSocket connections.</p>
+              <ul class="project-tags" aria-label="Technologies used">
+                <li><span class="project-tag">React</span></li>
+                <li><span class="project-tag">TypeScript</span></li>
+                <li><span class="project-tag">Node.js</span></li>
+                <li><span class="project-tag">PostgreSQL</span></li>
+                <li><span class="project-tag">WebSockets</span></li>
+                <li><span class="project-tag">Redis</span></li>
+                <li><span class="project-tag">AWS</span></li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View TaskFlow live demo">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+                  Live Demo
+                </a>
+                <a href="#" class="project-link" aria-label="View TaskFlow on GitHub">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+            <div class="project-visual" aria-hidden="true">
+              <div class="code-decoration">
+                <div><span class="token-keyword">const</span> board = <span class="token-keyword">await</span> <span class="token-fn">getBoard</span>(<span class="token-string">"sprint-7"</span>);</div>
+                <div><span class="token-comment">// real-time sync via WebSocket</span></div>
+                <div><span class="token-fn">subscribe</span>(board.id, (update) => {</div>
+                <div>&nbsp;&nbsp;<span class="token-fn">setTasks</span>(update.tasks);</div>
+                <div>});</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" aria-labelledby="proj2-heading">
+            <div class="project-icon" aria-hidden="true">🎨</div>
+            <h3 id="proj2-heading" class="project-title">Prism UI — Design System</h3>
+            <p class="project-desc">A fully accessible, themeable component library with 50+ components. Dark mode, WCAG 2.1 AA compliance, and Storybook documentation baked in. Adopted by three client projects within six months of release.</p>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li><span class="project-tag">TypeScript</span></li>
+              <li><span class="project-tag">Radix UI</span></li>
+              <li><span class="project-tag">Tailwind CSS</span></li>
+              <li><span class="project-tag">Storybook</span></li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View Prism UI documentation">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+                Docs
+              </a>
+              <a href="#" class="project-link" aria-label="View Prism UI on GitHub">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" aria-labelledby="proj3-heading">
+            <div class="project-icon" aria-hidden="true">🏠</div>
+            <h3 id="proj3-heading" class="project-title">Nestwise — Real-Estate Marketplace</h3>
+            <p class="project-desc">A property search and listing platform for urban renters. Map-based search, saved searches with email alerts, landlord dashboards, and integrated Stripe payments for booking viewings. Reached 10k MAUs in year one.</p>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li><span class="project-tag">Next.js</span></li>
+              <li><span class="project-tag">Prisma</span></li>
+              <li><span class="project-tag">Stripe</span></li>
+              <li><span class="project-tag">Mapbox</span></li>
+              <li><span class="project-tag">Vercel</span></li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View Nestwise live app">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+                Live App
+              </a>
+              <a href="#" class="project-link" aria-label="View Nestwise on GitHub">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card" aria-labelledby="proj4-heading">
+            <div class="project-icon" aria-hidden="true">📦</div>
+            <h3 id="proj4-heading" class="project-title">ts-env-safe — npm Package</h3>
+            <p class="project-desc">A zero-dependency TypeScript utility for safe, typed environment variable access. Parse, validate, and transform env vars at startup with clear error messages. 900+ GitHub stars, 40k weekly downloads.</p>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li><span class="project-tag">TypeScript</span></li>
+              <li><span class="project-tag">npm</span></li>
+              <li><span class="project-tag">Vitest</span></li>
+              <li><span class="project-tag">Open Source</span></li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View ts-env-safe on npm">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+                npm
+              </a>
+              <a href="#" class="project-link" aria-label="View ts-env-safe on GitHub">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card" aria-labelledby="proj5-heading">
+            <div class="project-icon" aria-hidden="true">📊</div>
+            <h3 id="proj5-heading" class="project-title">Pulse — Analytics Dashboard</h3>
+            <p class="project-desc">An internal analytics dashboard for a SaaS company. Provides real-time metrics, funnel analysis, and custom report generation. Built with SSR for fast initial loads and WebSocket-powered live charts.</p>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li><span class="project-tag">Next.js</span></li>
+              <li><span class="project-tag">Recharts</span></li>
+              <li><span class="project-tag">Drizzle ORM</span></li>
+              <li><span class="project-tag">Tailwind</span></li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View Pulse case study">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+                Case Study
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card" aria-labelledby="proj6-heading">
+            <div class="project-icon" aria-hidden="true">✍️</div>
+            <h3 id="proj6-heading" class="project-title">Quill — Collaborative Editor</h3>
+            <p class="project-desc">A minimalist collaborative writing tool with conflict-free real-time sync using Yjs CRDTs. Supports markdown, inline comments, version history, and PDF export. Fully keyboard accessible.</p>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li><span class="project-tag">React</span></li>
+              <li><span class="project-tag">Yjs</span></li>
+              <li><span class="project-tag">TipTap</span></li>
+              <li><span class="project-tag">WebRTC</span></li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View Quill live demo">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+                Demo
+              </a>
+              <a href="#" class="project-link" aria-label="View Quill on GitHub">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="container" style="padding:2rem 0 5rem;text-align:center" aria-labelledby="collab-heading">
+        <p class="section-tag">Let's work together</p>
+        <h2 id="collab-heading" class="section-title" style="font-size:1.9rem;margin-bottom:0.75rem">Have a project in mind?</h2>
+        <p style="color:var(--color-text-muted);margin-bottom:2rem;max-width:440px;margin-left:auto;margin-right:auto">I'm available for freelance and consulting engagements. Let's talk about what we can build together.</p>
+        <a href="/contact.html" class="btn btn-primary">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Get in Touch
+        </a>
+      </section>
+
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-inner">
+        <p class="footer-copy">&copy; 2026 <a href="/">Alex Morgan</a>. Built with semantic HTML, CSS &amp; vanilla JS.</p>
+        <nav aria-label="Social media links">
+          <ul class="footer-social" role="list">
+            <li>
+              <a href="https://github.com" class="social-link" aria-label="Alex Morgan on GitHub" rel="noopener noreferrer" target="_blank">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com" class="social-link" aria-label="Alex Morgan on LinkedIn" rel="noopener noreferrer" target="_blank">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://twitter.com" class="social-link" aria-label="Alex Morgan on X (Twitter)" rel="noopener noreferrer" target="_blank">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+
+    <style>
+      /* Visually hidden but accessible to screen readers */
+      .visually-hidden {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+    </style>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Meta Tags -->
+    <title>Alex Morgan — Full-Stack Developer &amp; Designer</title>
+    <meta name="description" content="Alex Morgan is a full-stack developer and designer who builds fast, accessible, and beautiful web experiences. Based in San Francisco." />
+    <meta name="keywords" content="full-stack developer, web designer, React, TypeScript, Node.js, portfolio, San Francisco" />
+    <meta name="author" content="Alex Morgan" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Alex Morgan — Full-Stack Developer &amp; Designer" />
+    <meta property="og:description" content="Alex Morgan is a full-stack developer and designer who builds fast, accessible, and beautiful web experiences." />
+    <meta property="og:url" content="https://alexmorgan.dev/" />
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://alexmorgan.dev/" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- Skip to main content (WCAG 2.4.1) -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- =========================================================
+         Site Header & Primary Navigation
+         ========================================================= -->
+    <header class="site-header" role="banner">
+      <nav class="nav-inner" aria-label="Primary navigation">
+        <a href="/" class="nav-logo" aria-label="Alex Morgan — Home">Alex<span>.</span></a>
+
+        <ul class="nav-links" id="nav-links" role="list">
+          <li><a href="/"             class="nav-link" aria-current="page">Home</a></li>
+          <li><a href="/about.html"   class="nav-link">About</a></li>
+          <li><a href="/projects.html" class="nav-link">Projects</a></li>
+          <li><a href="/contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <button class="nav-toggle" id="nav-toggle" aria-controls="nav-links" aria-expanded="false" aria-label="Open navigation menu">
+          <svg class="icon-menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+          <svg class="icon-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" hidden>
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <!-- =========================================================
+         Main Content
+         ========================================================= -->
+    <main id="main-content" tabindex="-1">
+
+      <!-- Hero -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <p class="hero-eyebrow animate-in">Available for work</p>
+        <h1 id="hero-heading" class="animate-in animate-in-delay-1">
+          I build things<br>for the <span class="highlight">web</span>.
+        </h1>
+        <p class="hero-description animate-in animate-in-delay-2">
+          Full-stack developer &amp; designer focused on crafting accessible,
+          performant web experiences. I turn complex problems into clean,
+          elegant solutions.
+        </p>
+        <div class="hero-cta animate-in animate-in-delay-3">
+          <a href="/projects.html" class="btn btn-primary">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            View My Work
+          </a>
+          <a href="/contact.html" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </section>
+
+      <!-- About Preview -->
+      <section class="about-section container" aria-labelledby="about-preview-heading">
+        <header class="section-header">
+          <p class="section-tag">About Me</p>
+          <h2 id="about-preview-heading" class="section-title">Crafting digital experiences<br>with purpose and precision.</h2>
+          <p class="section-subtitle">5+ years turning ideas into robust applications. From pixel-perfect UIs to scalable back-end systems.</p>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>I'm a full-stack developer based in San Francisco with a passion for building products that are not just functional, but delightful. My focus is on accessibility, performance, and developer experience.</p>
+            <p>When I'm not shipping code, I contribute to open source, write about web development, and mentor junior engineers at local meetups.</p>
+            <ul class="skill-list" aria-label="Technologies I work with">
+              <li><span class="skill-tag">TypeScript</span></li>
+              <li><span class="skill-tag">React</span></li>
+              <li><span class="skill-tag">Node.js</span></li>
+              <li><span class="skill-tag">PostgreSQL</span></li>
+              <li><span class="skill-tag">Next.js</span></li>
+              <li><span class="skill-tag">Tailwind CSS</span></li>
+              <li><span class="skill-tag">Docker</span></li>
+              <li><span class="skill-tag">AWS</span></li>
+            </ul>
+            <div style="margin-top:1.75rem">
+              <a href="/about.html" class="btn btn-outline">
+                Full Bio
+                <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <dl class="stats-grid" aria-label="Career highlights">
+            <div class="stat-card">
+              <dt class="stat-label">Years Experience</dt>
+              <dd class="stat-number">5+</dd>
+            </div>
+            <div class="stat-card">
+              <dt class="stat-label">Projects Delivered</dt>
+              <dd class="stat-number">40+</dd>
+            </div>
+            <div class="stat-card">
+              <dt class="stat-label">Open Source Stars</dt>
+              <dd class="stat-number">2.1k</dd>
+            </div>
+            <div class="stat-card">
+              <dt class="stat-label">Happy Clients</dt>
+              <dd class="stat-number">18</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- Featured Projects Preview -->
+      <section class="projects-section container" aria-labelledby="projects-preview-heading">
+        <header class="section-header">
+          <p class="section-tag">Selected Work</p>
+          <h2 id="projects-preview-heading" class="section-title">Things I've built.</h2>
+          <p class="section-subtitle">A handful of projects I'm proud of. See the full list on the projects page.</p>
+        </header>
+
+        <div class="projects-grid">
+          <!-- Featured card -->
+          <article class="project-card featured" aria-labelledby="proj-taskflow-heading">
+            <div class="project-body">
+              <p class="featured-badge" aria-label="Featured project">
+                <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                Featured
+              </p>
+              <h3 id="proj-taskflow-heading" class="project-title">TaskFlow — Project Management App</h3>
+              <p class="project-desc">A real-time collaborative project management tool built with React, Node.js, and WebSockets. Features drag-and-drop boards, role-based access control, and offline support via service workers.</p>
+              <ul class="project-tags" aria-label="Technologies used">
+                <li><span class="project-tag">React</span></li>
+                <li><span class="project-tag">Node.js</span></li>
+                <li><span class="project-tag">PostgreSQL</span></li>
+                <li><span class="project-tag">WebSockets</span></li>
+                <li><span class="project-tag">Redis</span></li>
+              </ul>
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View TaskFlow live demo">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+                  Live Demo
+                </a>
+                <a href="#" class="project-link" aria-label="View TaskFlow on GitHub">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+            <div class="project-visual" aria-hidden="true">
+              <div class="code-decoration">
+                <div><span class="token-keyword">const</span> board = <span class="token-keyword">await</span> <span class="token-fn">getBoard</span>(<span class="token-string">"sprint-7"</span>);</div>
+                <div><span class="token-comment">// real-time sync via WebSocket</span></div>
+                <div><span class="token-fn">subscribe</span>(board.id, (update) => {</div>
+                <div>&nbsp;&nbsp;<span class="token-fn">setTasks</span>(update.tasks);</div>
+                <div>});</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="project-card" aria-labelledby="proj-prism-heading">
+            <div class="project-icon" aria-hidden="true">🎨</div>
+            <h3 id="proj-prism-heading" class="project-title">Prism UI — Design System</h3>
+            <p class="project-desc">A fully accessible component library with 50+ components, dark mode, and comprehensive Storybook documentation. Built on Radix UI primitives and Tailwind CSS.</p>
+            <ul class="project-tags" aria-label="Technologies used">
+              <li><span class="project-tag">TypeScript</span></li>
+              <li><span class="project-tag">Radix UI</span></li>
+              <li><span class="project-tag">Tailwind</span></li>
+              <li><span class="project-tag">Storybook</span></li>
+            </ul>
+            <div class="project-links">
+              <a href="#" class="project-link" aria-label="View Prism UI live demo">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+                Docs
+              </a>
+              <a href="#" class="project-link" aria-label="View Prism UI on GitHub">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div style="margin-top:2.5rem;text-align:center">
+          <a href="/projects.html" class="btn btn-outline">
+            See All Projects
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- =========================================================
+         Site Footer
+         ========================================================= -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-inner">
+        <p class="footer-copy">&copy; 2026 <a href="/">Alex Morgan</a>. Built with semantic HTML, CSS &amp; vanilla JS.</p>
+        <nav aria-label="Social media links">
+          <ul class="footer-social" role="list">
+            <li>
+              <a href="https://github.com" class="social-link" aria-label="Alex Morgan on GitHub" rel="noopener noreferrer" target="_blank">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com" class="social-link" aria-label="Alex Morgan on LinkedIn" rel="noopener noreferrer" target="_blank">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://twitter.com" class="social-link" aria-label="Alex Morgan on X (Twitter)" rel="noopener noreferrer" target="_blank">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
